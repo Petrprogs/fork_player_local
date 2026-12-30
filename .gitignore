@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Локальные архивы и runtime-данные портала
+Archive.tar.gz
+*.tar.gz
+data/*.json
+data/devices/
+data/*.jsonl
+!data/.gitkeep
