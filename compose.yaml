@@ -6,6 +6,10 @@ services:
     init: true
     ports:
       - "${FORK_PLAYER_PORT:-5000}:5000"
+    environment:
+      # Optional: bare address (e.g. http://<host>) seeded by old templates
+      # into quick-enter history; entries matching it are dropped on fimport.
+      - "FORK_PLAYER_LEGACY_IP=${FORK_PLAYER_LEGACY_IP:-}"
     volumes:
       - portal-data:/app/data
     security_opt:
