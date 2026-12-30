@@ -20,9 +20,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Note: this license covers the server code written for this repository
-(app.py, Dockerfile, compose.yaml and configuration). Files under static/
-are third-party works (Fork Player client scripts, JW Player, jQuery,
-Underscore.js and graphics) and are NOT covered by this license; they remain
-subject to their respective owners' terms. They are included as-is so the
-portal can run locally.
